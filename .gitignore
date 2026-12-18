@@ -1,0 +1,10 @@
+.env
+.venv/
+# collected data stays local: it contains scraped profiles
+data/*
+!data/.gitkeep
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+build/

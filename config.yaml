@@ -1,0 +1,85 @@
+artist:
+  name: Gisco
+  aliases: [Dixmount]
+  released_on: [organicsociety, Nihil Sine Musica]   # flagged, not removed
+  city: Tunis                  # used in pitch emails
+  latest_release: https://organicsociety.bandcamp.com/album/enter-the-gisco-nsm006
+  links:                       # shown in pitch emails, in this order
+    Bandcamp: https://organicsociety.bandcamp.com/album/enter-the-gisco-nsm006
+    Spotify: https://open.spotify.com/artist/6c5kjcm0jiskEsyaBCmtMt
+
+bandcamp:
+  seed_releases:
+    - https://organicsociety.bandcamp.com/album/enter-the-gisco-nsm006
+  extra_fans: []               # bandcamp usernames to add manually
+  max_items_per_fan: 300
+  min_seconds_between_requests: 2.0
+  seed_keywords: [minimal, rominimal, microhouse, deep tech]   # + discogs.styles
+
+discogs:
+  genre: Electronic
+  styles: [Minimal, Deep House, Tech House, House]
+  years: [2024, 2025, 2026]
+  max_pages_per_query: 5
+  min_seconds_between_requests: 1.1
+  ignored_labels: [Not On Label, Self-released, White Label]
+
+enrichment:                    # name, location and Discogs releases of fans' labels
+  min_fans: 2                  # only accounts owned by at least this many fans
+
+regions:
+  target: [europe, mena]
+  europe: [Europe, UK, Germany, France, Romania, Italy, Spain, Netherlands, Belgium,
+           Portugal, Switzerland, Austria, Poland, Czech Republic, Hungary, Bulgaria,
+           Greece, Sweden, Denmark, Norway, Finland, Ireland, Serbia, Croatia, Slovenia,
+           Ukraine, Lithuania, Latvia, Estonia, Slovakia, Moldova, United Kingdom, Czechia,
+           North Macedonia, Albania, Bosnia and Herzegovina, Montenegro, Kosovo, Iceland,
+           Luxembourg, Malta, Cyprus, Belarus, Monaco, Andorra, Liechtenstein, San Marino,
+           Macedonia, Czechoslovakia, Yugoslavia, Serbia and Montenegro,
+           Czech Republic & Slovakia, Scandinavia, Benelux, UK & Europe, UK & Ireland]
+  mena: [Tunisia, Morocco, Algeria, Egypt, Lebanon, Jordan, Israel, Turkey, UAE,
+         United Arab Emirates, Saudi Arabia, Qatar, Bahrain, Kuwait, Oman, Libya, Palestine,
+         Iraq, Syria, Yemen, Iran, Sudan, Türkiye, Turkiye]
+
+scoring:
+  weights:                     # normalised automatically
+    fan_overlap: 0.40
+    scene_activity: 0.25
+    openness: 0.15
+    recency: 0.10
+    region: 0.10
+  min_fan_overlap: 2           # keep label if fan_overlap >= this ...
+  min_scene_releases: 3        # ... OR scene_releases >= this
+
+digest:                        # weekly summary posted as a GitHub issue
+  dashboard_url: http://localhost:8501   # your hosted dashboard, linked in the digest
+  notify: []             # GitHub accounts mentioned, so GitHub emails them
+
+trello:                        # one-way sync of tracked labels/promoters (optional)
+  # board_id: your-board-id      # leave unset to disable the sync
+
+http:
+  contact: https://github.com/samitfifha/label-scout   # shown in the User-Agent
+  cache_ttl_days: 7
+
+bookings:                      # promoters & clubs ranking (v2)
+  weights:                     # normalised automatically
+    affinity: 0.45             # distinct reference artists they booked
+    activity: 0.25             # events with reference artists
+    recency: 0.15              # last such event
+    region: 0.15               # Europe / MENA fit
+  suggestion_labels: 20        # suggest artists releasing on the top N labels
+
+aliases: {}                    # manual fixes: {bandcamp_account: discogs_name}
+
+paths:
+  database: data/label_scout.sqlite
+  cache_dir: data/cache
+  export_csv: data/labels_ranked.csv
+  inputs: inputs.yaml           # links added from the dashboard
+  tracking: data/tracking.csv  # tracking edited in the dashboard
+  events: data/events.csv                    # bookings: events
+  reference_artists: data/reference_artists.csv
+  booking_tracking: data/booking_tracking.csv
+  bookings_csv: data/bookings_ranked.csv
+  pitch_template: data/pitch_template.txt   # edited in the dashboard

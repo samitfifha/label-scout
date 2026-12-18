@@ -1,0 +1,3981 @@
+{
+    "pagination": {
+        "page": 1,
+        "pages": 1,
+        "per_page": 100,
+        "items": 88,
+        "urls": {}
+    },
+    "results": [
+        {
+            "country": "Romania",
+            "year": "2017",
+            "format": [
+                "File",
+                "WAV",
+                "EP"
+            ],
+            "label": [
+                "Welter Records"
+            ],
+            "type": "release",
+            "genre": [
+                "Electronic"
+            ],
+            "style": [
+                "Minimal",
+                "Techno"
+            ],
+            "id": 10845035,
+            "barcode": [],
+            "master_id": 0,
+            "master_url": null,
+            "uri": "/release/10845035-Various-017",
+            "catno": "WR017",
+            "title": "Various - 017",
+            "thumb": "",
+            "cover_image": "",
+            "resource_url": "https://api.discogs.com/releases/10845035",
+            "community": {
+                "want": 15,
+                "have": 5
+            },
+            "format_quantity": 0,
+            "formats": [
+                {
+                    "name": "File",
+                    "qty": "4",
+                    "descriptions": [
+                        "WAV",
+                        "EP"
+                    ]
+                }
+            ]
+        },
+        {
+            "country": "Romania",
+            "year": "2018",
+            "format": [
+                "File",
+                "WAV",
+                "EP"
+            ],
+            "label": [
+                "Welter Records"
+            ],
+            "type": "release",
+            "genre": [
+                "Electronic"
+            ],
+            "style": [
+                "Minimal",
+                "Techno"
+            ],
+            "id": 11900149,
+            "barcode": [],
+            "master_id": 0,
+            "master_url": null,
+            "uri": "/release/11900149-Prctr-041",
+            "catno": "WR041",
+            "title": "Prctr - 041",
+            "thumb": "",
+            "cover_image": "",
+            "resource_url": "https://api.discogs.com/releases/11900149",
+            "community": {
+                "want": 1,
+                "have": 3
+            },
+            "format_quantity": 0,
+            "formats": [
+                {
+                    "name": "File",
+                    "qty": "3",
+                    "descriptions": [
+                        "WAV",
+                        "EP"
+                    ]
+                }
+            ]
+        },
+        {
+            "country": "Romania",
+            "year": "2018",
+            "format": [
+                "File",
+                "WAV",
+                "EP"
+            ],
+            "label": [
+                "Welter Records"
+            ],
+            "type": "release",
+            "genre": [
+                "Electronic"
+            ],
+            "style": [
+                "Minimal",
+                "Techno"
+            ],
+            "id": 11692506,
+            "barcode": [],
+            "master_id": 0,
+            "master_url": null,
+            "uri": "/release/11692506-Marco-Gonzalez-035",
+            "catno": "WR035",
+            "title": "Marco Gonzalez - 035",
+            "thumb": "",
+            "cover_image": "",
+            "resource_url": "https://api.discogs.com/releases/11692506",
+            "community": {
+                "want": 0,
+                "have": 2
+            },
+            "format_quantity": 0,
+            "formats": [
+                {
+                    "name": "File",
+                    "qty": "3",
+                    "descriptions": [
+                        "WAV",
+                        "EP"
+                    ]
+                }
+            ]
+        },
+        {
+            "country": "Romania",
+            "year": "2017",
+            "format": [
+                "File",
+                "WAV",
+                "EP"
+            ],
+            "label": [
+                "Welter Records"
+            ],
+            "type": "release",
+            "genre": [
+                "Electronic"
+            ],
+            "style": [
+                "Minimal",
+                "Techno"
+            ],
+            "id": 10257091,
+            "barcode": [],
+            "master_id": 0,
+            "master_url": null,
+            "uri": "/release/10257091-Unknown-Artist-001",
+            "catno": "WR001",
+            "title": "Unknown Artist - 001",
+            "thumb": "",
+            "cover_image": "",
+            "resource_url": "https://api.discogs.com/releases/10257091",
+            "community": {
+                "want": 3,
+                "have": 3
+            },
+            "format_quantity": 0,
+            "formats": [
+                {
+                    "name": "File",
+                    "qty": "4",
+                    "descriptions": [
+                        "WAV",
+                        "EP"
+                    ]
+                }
+            ]
+        },
+        {
+            "country": "Romania",
+            "year": "2018",
+            "format": [
+                "File",
+                "WAV",
+                "EP"
+            ],
+            "label": [
+                "Welter Records"
+            ],
+            "type": "release",
+            "genre": [
+                "Electronic"
+            ],
+            "style": [
+                "Minimal",
+                "Techno",
+                "Minimal Techno"
+            ],
+            "id": 12777281,
+            "barcode": [],
+            "master_id": 0,
+            "master_url": null,
+            "uri": "/release/12777281-Lrnzzo-069",
+            "catno": "WR069",
+            "title": "Lrnzzo - 069",
+            "thumb": "",
+            "cover_image": "",
+            "resource_url": "https://api.discogs.com/releases/12777281",
+            "community": {
+                "want": 2,
+                "have": 3
+            },
+            "format_quantity": 0,
+            "formats": [
+                {
+                    "name": "File",
+                    "qty": "3",
+                    "descriptions": [
+                        "WAV",
+                        "EP"
+                    ]
+                }
+            ]
+        },
+        {
+            "country": "Romania",
+            "year": "2017",
+            "format": [
+                "File",
+                "WAV",
+                "EP"
+            ],
+            "label": [
+                "Welter Records"
+            ],
+            "type": "release",
+            "genre": [
+                "Electronic"
+            ],
+            "style": [
+                "Minimal",
+                "Techno"
+            ],
+            "id": 11289751,
+            "barcode": [],
+            "master_id": 0,
+            "master_url": null,
+            "uri": "/release/11289751-Kevin-Rivara-025",
+            "catno": "WR025",
+            "title": "Kevin Rivara - 025",
+            "thumb": "",
+            "cover_image": "",
+            "resource_url": "https://api.discogs.com/releases/11289751",
+            "community": {
+                "want": 1,
+                "have": 3
+            },
+            "format_quantity": 0,
+            "formats": [
+                {
+                    "name": "File",
+                    "qty": "4",
+                    "descriptions": [
+                        "WAV",
+                        "EP"
+                    ]
+                }
+            ]
+        },
+        {
+            "country": "Romania",
+            "year": "2018",
+            "format": [
+                "File",
+                "WAV",
+                "EP"
+            ],
+            "label": [
+                "Welter Records"
+            ],
+            "type": "release",
+            "genre": [
+                "Electronic"
+            ],
+            "style": [
+                "Minimal",
+                "Techno"
+            ],
+            "id": 11998541,
+            "barcode": [],
+            "master_id": 0,
+            "master_url": null,
+            "uri": "/release/11998541-Balaur-044",
+            "catno": "WR044",
+            "title": "Balaur - 044",
+            "thumb": "",
+            "cover_image": "",
+            "resource_url": "https://api.discogs.com/releases/11998541",
+            "community": {
+                "want": 0,
+                "have": 2
+            },
+            "format_quantity": 0,
+            "formats": [
+                {
+                    "name": "File",
+                    "qty": "3",
+                    "descriptions": [
+                        "WAV",
+                        "EP"
+                    ]
+                }
+            ]
+        },
+        {
+            "country": "Romania",
+            "year": "2018",
+            "format": [
+                "File",
+                "WAV",
+                "EP"
+            ],
+            "label": [
+                "Welter Records"
+            ],
+            "type": "release",
+            "genre": [
+                "Electronic"
+            ],
+            "style": [
+                "Minimal",
+                "Techno",
+                "Abstract"
+            ],
+            "id": 12209002,
+            "barcode": [],
+            "master_id": 0,
+            "master_url": null,
+            "uri": "/release/12209002-Morgen-Wurde-051",
+            "catno": "WR051",
+            "title": "Morgen Wurde - 051",
+            "thumb": "",
+            "cover_image": "",
+            "resource_url": "https://api.discogs.com/releases/12209002",
+            "community": {
+                "want": 1,
+                "have": 5
+            },
+            "format_quantity": 0,
+            "formats": [
+                {
+                    "name": "File",
+                    "qty": "3",
+                    "descriptions": [
+                        "WAV",
+                        "EP"
+                    ]
+                }
+            ]
+        },
+        {
+            "country": "Romania",
+            "year": "2017",
+            "format": [
+                "File",
+                "WAV",
+                "EP"
+            ],
+            "label": [
+                "Welter Records"
+            ],
+            "type": "release",
+            "genre": [
+                "Electronic"
+            ],
+            "style": [
+                "Minimal",
+                "Techno"
+            ],
+            "id": 10695961,
+            "barcode": [],
+            "master_id": 0,
+            "master_url": null,
+            "uri": "/release/10695961-Octave-013-",
+            "catno": "WR013",
+            "title": "Octave (10) - 013 ",
+            "thumb": "",
+            "cover_image": "",
+            "resource_url": "https://api.discogs.com/releases/10695961",
+            "community": {
+                "want": 8,
+                "have": 3
+            },
+            "format_quantity": 0,
+            "formats": [
+                {
+                    "name": "File",
+                    "qty": "3",
+                    "descriptions": [
+                        "WAV",
+                        "EP"
+                    ]
+                }
+            ]
+        },
+        {
+            "country": "Romania",
+            "year": "2018",
+            "format": [
+                "File",
+                "WAV",
+                "EP"
+            ],
+            "label": [
+                "Welter Records"
+            ],
+            "type": "release",
+            "genre": [
+                "Electronic"
+            ],
+            "style": [
+                "Minimal",
+                "Techno",
+                "Minimal Techno"
+            ],
+            "id": 12777261,
+            "barcode": [],
+            "master_id": 0,
+            "master_url": null,
+            "uri": "/release/12777261-Miguelle-067",
+            "catno": "WR067",
+            "title": "Miguelle (2) - 067",
+            "thumb": "",
+            "cover_image": "",
+            "resource_url": "https://api.discogs.com/releases/12777261",
+            "community": {
+                "want": 3,
+                "have": 3
+            },
+            "format_quantity": 0,
+            "formats": [
+                {
+                    "name": "File",
+                    "qty": "4",
+                    "descriptions": [
+                        "WAV",
+                        "EP"
+                    ]
+                }
+            ]
+        },
+        {
+            "country": "Romania",
+            "year": "2018",
+            "format": [
+                "File",
+                "WAV",
+                "EP"
+            ],
+            "label": [
+                "Welter Records"
+            ],
+            "type": "release",
+            "genre": [
+                "Electronic"
+            ],
+            "style": [
+                "Minimal",
+                "Techno"
+            ],
+            "id": 11585336,
+            "barcode": [],
+            "master_id": 0,
+            "master_url": null,
+            "uri": "/release/11585336-Dragne-032",
+            "catno": "WR032",
+            "title": "Dragne - 032",
+            "thumb": "",
+            "cover_image": "",
+            "resource_url": "https://api.discogs.com/releases/11585336",
+            "community": {
+                "want": 2,
+                "have": 3
+            },
+            "format_quantity": 0,
+            "formats": [
+                {
+                    "name": "File",
+                    "qty": "3",
+                    "descriptions": [
+                        "WAV",
+                        "EP"
+                    ]
+                }
+            ]
+        },
+        {
+            "country": "Romania",
+            "year": "2017",
+            "format": [
+                "File",
+                "WAV",
+                "EP"
+            ],
+            "label": [
+                "Welter Records"
+            ],
+            "type": "release",
+            "genre": [
+                "Electronic"
+            ],
+            "style": [
+                "Minimal",
+                "Techno"
+            ],
+            "id": 11128987,
+            "barcode": [],
+            "master_id": 0,
+            "master_url": null,
+            "uri": "/release/11128987-Yateme-021",
+            "catno": "WR021",
+            "title": "Yateme - 021",
+            "thumb": "",
+            "cover_image": "",
+            "resource_url": "https://api.discogs.com/releases/11128987",
+            "community": {
+                "want": 1,
+                "have": 3
+            },
+            "format_quantity": 0,
+            "formats": [
+                {
+                    "name": "File",
+                    "qty": "4",
+                    "descriptions": [
+                        "WAV",
+                        "EP"
+                    ]
+                }
+            ]
+        },
+        {
+            "country": "Romania",
+            "year": "2018",
+            "format": [
+                "File",
+                "WAV",
+                "EP"
+            ],
+            "label": [
+                "Welter Records"
+            ],
+            "type": "release",
+            "genre": [
+                "Electronic"
+            ],
+            "style": [
+                "Minimal",
+                "Techno"
+            ],
+            "id": 11620548,
+            "barcode": [],
+            "master_id": 0,
+            "master_url": null,
+            "uri": "/release/11620548-Pablo-Blaster-033",
+            "catno": "WR033",
+            "title": "Pablo Blaster - 033",
+            "thumb": "",
+            "cover_image": "",
+            "resource_url": "https://api.discogs.com/releases/11620548",
+            "community": {
+                "want": 0,
+                "have": 2
+            },
+            "format_quantity": 0,
+            "formats": [
+                {
+                    "name": "File",
+                    "qty": "4",
+                    "descriptions": [
+                        "WAV",
+                        "EP"
+                    ]
+                }
+            ]
+        },
+        {
+            "country": "Romania",
+            "year": "2019",
+            "format": [
+                "File",
+                "WAV",
+                "EP"
+            ],
+            "label": [
+                "Welter Records"
+            ],
+            "type": "release",
+            "genre": [
+                "Electronic"
+            ],
+            "style": [
+                "Minimal",
+                "Techno",
+                "House",
+                "Minimal Techno"
+            ],
+            "id": 13436620,
+            "barcode": [],
+            "master_id": 0,
+            "master_url": null,
+            "uri": "/release/13436620-Roshu-085",
+            "catno": "WR085",
+            "title": "Roshu - 085",
+            "thumb": "",
+            "cover_image": "",
+            "resource_url": "https://api.discogs.com/releases/13436620",
+            "community": {
+                "want": 2,
+                "have": 3
+            },
+            "format_quantity": 0,
+            "formats": [
+                {
+                    "name": "File",
+                    "qty": "1",
+                    "descriptions": [
+                        "WAV",
+                        "EP"
+                    ]
+                }
+            ]
+        },
+        {
+            "country": "Romania",
+            "year": "2018",
+            "format": [
+                "File",
+                "WAV",
+                "EP"
+            ],
+            "label": [
+                "Welter Records"
+            ],
+            "type": "release",
+            "genre": [
+                "Electronic"
+            ],
+            "style": [
+                "Minimal",
+                "Techno"
+            ],
+            "id": 11967586,
+            "barcode": [],
+            "master_id": 0,
+            "master_url": null,
+            "uri": "/release/11967586-Asvedu-043",
+            "catno": "WR043",
+            "title": "Asvedu - 043",
+            "thumb": "",
+            "cover_image": "",
+            "resource_url": "https://api.discogs.com/releases/11967586",
+            "community": {
+                "want": 1,
+                "have": 3
+            },
+            "format_quantity": 0,
+            "formats": [
+                {
+                    "name": "File",
+                    "qty": "3",
+                    "descriptions": [
+                        "WAV",
+                        "EP"
+                    ]
+                }
+            ]
+        },
+        {
+            "country": "Romania",
+            "year": "2020",
+            "format": [
+                "File",
+                "MP3",
+                "EP"
+            ],
+            "label": [
+                "Welter Records"
+            ],
+            "type": "release",
+            "genre": [
+                "Electronic"
+            ],
+            "style": [
+                "Deep Techno",
+                "Acid"
+            ],
+            "id": 14800578,
+            "barcode": [],
+            "master_id": 0,
+            "master_url": null,
+            "uri": "/release/14800578-Fedu-127",
+            "catno": "WR127",
+            "title": "Fedu - 127",
+            "thumb": "",
+            "cover_image": "",
+            "resource_url": "https://api.discogs.com/releases/14800578",
+            "community": {
+                "want": 3,
+                "have": 1
+            },
+            "format_quantity": 0,
+            "formats": [
+                {
+                    "name": "File",
+                    "qty": "3",
+                    "text": "320 kbps",
+                    "descriptions": [
+                        "MP3",
+                        "EP"
+                    ]
+                }
+            ]
+        },
+        {
+            "country": "Romania",
+            "year": "2020",
+            "format": [
+                "File",
+                "WAV",
+                "EP"
+            ],
+            "label": [
+                "Welter Records"
+            ],
+            "type": "release",
+            "genre": [
+                "Electronic"
+            ],
+            "style": [
+                "Techno"
+            ],
+            "id": 24085700,
+            "barcode": [
+                "https://welterrecords.bandcamp.com/album/dragne-welter139"
+            ],
+            "master_id": 0,
+            "master_url": null,
+            "uri": "/release/24085700-Dragne-WELTER139",
+            "catno": "WELTER139",
+            "title": "Dragne - WELTER139",
+            "thumb": "",
+            "cover_image": "",
+            "resource_url": "https://api.discogs.com/releases/24085700",
+            "community": {
+                "want": 1,
+                "have": 0
+            },
+            "format_quantity": 0,
+            "formats": [
+                {
+                    "name": "File",
+                    "qty": "1",
+                    "descriptions": [
+                        "WAV",
+                        "EP"
+                    ]
+                }
+            ]
+        },
+        {
+            "country": "Romania",
+            "year": "2017",
+            "format": [
+                "File",
+                "WAV",
+                "EP"
+            ],
+            "label": [
+                "Welter Records"
+            ],
+            "type": "release",
+            "genre": [
+                "Electronic"
+            ],
+            "style": [
+                "Minimal Techno"
+            ],
+            "id": 10793349,
+            "barcode": [],
+            "master_id": 0,
+            "master_url": null,
+            "uri": "/release/10793349-Various-Artists-016",
+            "catno": "WR016",
+            "title": "Various Artists* - 016",
+            "thumb": "",
+            "cover_image": "",
+            "resource_url": "https://api.discogs.com/releases/10793349",
+            "community": {
+                "want": 12,
+                "have": 4
+            },
+            "format_quantity": 0,
+            "formats": [
+                {
+                    "name": "File",
+                    "qty": "4",
+                    "descriptions": [
+                        "WAV",
+                        "EP"
+                    ]
+                }
+            ]
+        },
+        {
+            "country": "Romania",
+            "year": "2018",
+            "format": [
+                "File",
+                "WAV",
+                "EP"
+            ],
+            "label": [
+                "Welter Records"
+            ],
+            "type": "release",
+            "genre": [
+                "Electronic"
+            ],
+            "style": [
+                "Minimal",
+                "Techno",
+                "Breakbeat"
+            ],
+            "id": 11834499,
+            "barcode": [],
+            "master_id": 0,
+            "master_url": null,
+            "uri": "/release/11834499-Bambz-039",
+            "catno": "WR039",
+            "title": "Bambz - 039",
+            "thumb": "",
+            "cover_image": "",
+            "resource_url": "https://api.discogs.com/releases/11834499",
+            "community": {
+                "want": 5,
+                "have": 4
+            },
+            "format_quantity": 0,
+            "formats": [
+                {
+                    "name": "File",
+                    "qty": "3",
+                    "descriptions": [
+                        "WAV",
+                        "EP"
+                    ]
+                }
+            ]
+        },
+        {
+            "country": "Romania",
+            "year": "2017",
+            "format": [
+                "File",
+                "WAV",
+                "EP"
+            ],
+            "label": [
+                "Welter Records"
+            ],
+            "type": "release",
+            "genre": [
+                "Electronic"
+            ],
+            "style": [
+                "Minimal",
+                "Techno"
+            ],
+            "id": 10370830,
+            "barcode": [],
+            "master_id": 0,
+            "master_url": null,
+            "uri": "/release/10370830-Various-004",
+            "catno": "WR004",
+            "title": "Various - 004",
+            "thumb": "",
+            "cover_image": "",
+            "resource_url": "https://api.discogs.com/releases/10370830",
+            "community": {
+                "want": 1,
+                "have": 2
+            },
+            "format_quantity": 0,
+            "formats": [
+                {
+                    "name": "File",
+                    "qty": "4",
+                    "descriptions": [
+                        "WAV",
+                        "EP"
+                    ]
+                }
+            ]
+        },
+        {
+            "country": "Romania",
+            "year": "2020",
+            "format": [
+                "File",
+                "WAV"
+            ],
+            "label": [
+                "Welter Records"
+            ],
+            "type": "release",
+            "genre": [
+                "Electronic"
+            ],
+            "style": [
+                "Minimal",
+                "House",
+                "Progressive House",
+                "Tech House"
+            ],
+            "id": 21144643,
+            "barcode": [],
+            "master_id": 0,
+            "master_url": null,
+            "uri": "/release/21144643-Heimyl-LP-160",
+            "catno": "160",
+            "title": "Heimyl - LP 160",
+            "thumb": "",
+            "cover_image": "",
+            "resource_url": "https://api.discogs.com/releases/21144643",
+            "community": {
+                "want": 3,
+                "have": 1
+            },
+            "format_quantity": 0,
+            "formats": [
+                {
+                    "name": "File",
+                    "qty": "1",
+                    "descriptions": [
+                        "WAV"
+                    ]
+                }
+            ]
+        },
+        {
+            "country": "Romania",
+            "year": "2018",
+            "format": [
+                "File",
+                "WAV",
+                "EP"
+            ],
+            "label": [
+                "Welter Records"
+            ],
+            "type": "release",
+            "genre": [
+                "Electronic"
+            ],
+            "style": [
+                "Minimal",
+                "Techno"
+            ],
+            "id": 11388063,
+            "barcode": [],
+            "master_id": 0,
+            "master_url": null,
+            "uri": "/release/11388063-Jonas-Lang-027",
+            "catno": "WR027",
+            "title": "Jonas Lang - 027",
+            "thumb": "",
+            "cover_image": "",
+            "resource_url": "https://api.discogs.com/releases/11388063",
+            "community": {
+                "want": 2,
+                "have": 4
+            },
+            "format_quantity": 0,
+            "formats": [
+                {
+                    "name": "File",
+                    "qty": "4",
+                    "descriptions": [
+                        "WAV",
+                        "EP"
+                    ]
+                }
+            ]
+        },
+        {
+            "country": "Romania",
+            "year": "2017",
+            "format": [
+                "File",
+                "WAV",
+                "EP"
+            ],
+            "label": [
+                "Welter Records"
+            ],
+            "type": "release",
+            "genre": [
+                "Electronic"
+            ],
+            "style": [
+                "Minimal",
+                "Techno"
+            ],
+            "id": 10728556,
+            "barcode": [],
+            "master_id": 0,
+            "master_url": null,
+            "uri": "/release/10728556-Various-014",
+            "catno": "WR014",
+            "title": "Various - 014",
+            "thumb": "",
+            "cover_image": "",
+            "resource_url": "https://api.discogs.com/releases/10728556",
+            "community": {
+                "want": 5,
+                "have": 2
+            },
+            "format_quantity": 0,
+            "formats": [
+                {
+                    "name": "File",
+                    "qty": "4",
+                    "descriptions": [
+                        "WAV",
+                        "EP"
+                    ]
+                }
+            ]
+        },
+        {
+            "country": "Romania",
+            "year": "2021",
+            "format": [
+                "File",
+                "FLAC",
+                "EP"
+            ],
+            "label": [
+                "Welter Records"
+            ],
+            "type": "release",
+            "genre": [
+                "Electronic"
+            ],
+            "style": [
+                "Deep House"
+            ],
+            "id": 20381605,
+            "barcode": [],
+            "master_id": 0,
+            "master_url": null,
+            "uri": "/release/20381605-Jemmi-189-EP",
+            "catno": "WELTER189",
+            "title": "Jemmi - 189 EP",
+            "thumb": "",
+            "cover_image": "",
+            "resource_url": "https://api.discogs.com/releases/20381605",
+            "community": {
+                "want": 1,
+                "have": 2
+            },
+            "format_quantity": 0,
+            "formats": [
+                {
+                    "name": "File",
+                    "qty": "3",
+                    "descriptions": [
+                        "FLAC",
+                        "EP"
+                    ]
+                }
+            ]
+        },
+        {
+            "country": "Romania",
+            "year": "2021",
+            "format": [
+                "File",
+                "FLAC",
+                "EP"
+            ],
+            "label": [
+                "Welter Records"
+            ],
+            "type": "release",
+            "genre": [
+                "Electronic"
+            ],
+            "style": [
+                "Deep House",
+                "Minimal"
+            ],
+            "id": 20381311,
+            "barcode": [],
+            "master_id": 0,
+            "master_url": null,
+            "uri": "/release/20381311-Maxseltram-192-EP",
+            "catno": "WELTER192",
+            "title": "Maxseltram - 192 EP",
+            "thumb": "",
+            "cover_image": "",
+            "resource_url": "https://api.discogs.com/releases/20381311",
+            "community": {
+                "want": 0,
+                "have": 2
+            },
+            "format_quantity": 0,
+            "formats": [
+                {
+                    "name": "File",
+                    "qty": "3",
+                    "descriptions": [
+                        "FLAC",
+                        "EP"
+                    ]
+                }
+            ]
+        },
+        {
+            "country": "Romania",
+            "year": "2018",
+            "format": [
+                "File",
+                "WAV",
+                "EP"
+            ],
+            "label": [
+                "Welter Records"
+            ],
+            "type": "release",
+            "genre": [
+                "Electronic"
+            ],
+            "style": [
+                "Minimal",
+                "Techno"
+            ],
+            "id": 11931691,
+            "barcode": [],
+            "master_id": 0,
+            "master_url": null,
+            "uri": "/release/11931691-Johnny-Davison-042",
+            "catno": "WR042",
+            "title": "Johnny Davison - 042",
+            "thumb": "",
+            "cover_image": "",
+            "resource_url": "https://api.discogs.com/releases/11931691",
+            "community": {
+                "want": 0,
+                "have": 2
+            },
+            "format_quantity": 0,
+            "formats": [
+                {
+                    "name": "File",
+                    "qty": "3",
+                    "descriptions": [
+                        "WAV",
+                        "EP"
+                    ]
+                }
+            ]
+        },
+        {
+            "country": "Romania",
+            "year": "2017",
+            "format": [
+                "File",
+                "WAV",
+                "EP"
+            ],
+            "label": [
+                "Welter Records"
+            ],
+            "type": "release",
+            "genre": [
+                "Electronic"
+            ],
+            "style": [
+                "Minimal",
+                "Techno"
+            ],
+            "id": 11076576,
+            "barcode": [],
+            "master_id": 0,
+            "master_url": null,
+            "uri": "/release/11076576-Various-020",
+            "catno": "WR020",
+            "title": "Various - 020",
+            "thumb": "",
+            "cover_image": "",
+            "resource_url": "https://api.discogs.com/releases/11076576",
+            "community": {
+                "want": 16,
+                "have": 7
+            },
+            "format_quantity": 0,
+            "formats": [
+                {
+                    "name": "File",
+                    "qty": "16",
+                    "descriptions": [
+                        "WAV",
+                        "EP"
+                    ]
+                }
+            ]
+        },
+        {
+            "country": "Romania",
+            "year": "2018",
+            "format": [
+                "File",
+                "WAV",
+                "EP"
+            ],
+            "label": [
+                "Welter Records"
+            ],
+            "type": "release",
+            "genre": [
+                "Electronic"
+            ],
+            "style": [
+                "Minimal",
+                "Techno"
+            ],
+            "id": 12446679,
+            "barcode": [],
+            "master_id": 0,
+            "master_url": null,
+            "uri": "/release/12446679-AkuF-058",
+            "catno": "WR058",
+            "title": "Aku.F - 058",
+            "thumb": "",
+            "cover_image": "",
+            "resource_url": "https://api.discogs.com/releases/12446679",
+            "community": {
+                "want": 1,
+                "have": 3
+            },
+            "format_quantity": 0,
+            "formats": [
+                {
+                    "name": "File",
+                    "qty": "4",
+                    "descriptions": [
+                        "WAV",
+                        "EP"
+                    ]
+                }
+            ]
+        },
+        {
+            "country": "Romania",
+            "year": "2018",
+            "format": [
+                "File",
+                "WAV",
+                "EP"
+            ],
+            "label": [
+                "Welter Records"
+            ],
+            "type": "release",
+            "genre": [
+                "Electronic"
+            ],
+            "style": [
+                "Minimal",
+                "Techno"
+            ],
+            "id": 12303171,
+            "barcode": [],
+            "master_id": 0,
+            "master_url": null,
+            "uri": "/release/12303171-Caminu-Unu-054",
+            "catno": "WR054",
+            "title": "Caminu Unu - 054",
+            "thumb": "",
+            "cover_image": "",
+            "resource_url": "https://api.discogs.com/releases/12303171",
+            "community": {
+                "want": 1,
+                "have": 3
+            },
+            "format_quantity": 0,
+            "formats": [
+                {
+                    "name": "File",
+                    "qty": "4",
+                    "descriptions": [
+                        "WAV",
+                        "EP"
+                    ]
+                }
+            ]
+        },
+        {
+            "country": "Romania",
+            "year": "2017",
+            "format": [
+                "File",
+                "WAV",
+                "EP"
+            ],
+            "label": [
+                "Welter Records"
+            ],
+            "type": "release",
+            "genre": [
+                "Electronic"
+            ],
+            "style": [
+                "Minimal",
+                "Techno"
+            ],
+            "id": 11354689,
+            "barcode": [],
+            "master_id": 0,
+            "master_url": null,
+            "uri": "/release/11354689-Type-B-026",
+            "catno": "WR026",
+            "title": "Type B. - 026",
+            "thumb": "",
+            "cover_image": "",
+            "resource_url": "https://api.discogs.com/releases/11354689",
+            "community": {
+                "want": 1,
+                "have": 3
+            },
+            "format_quantity": 0,
+            "formats": [
+                {
+                    "name": "File",
+                    "qty": "3",
+                    "descriptions": [
+                        "WAV",
+                        "EP"
+                    ]
+                }
+            ]
+        },
+        {
+            "country": "Romania",
+            "year": "2018",
+            "format": [
+                "File",
+                "WAV",
+                "EP"
+            ],
+            "label": [
+                "Welter Records"
+            ],
+            "type": "release",
+            "genre": [
+                "Electronic"
+            ],
+            "style": [
+                "Minimal",
+                "Techno"
+            ],
+            "id": 11483440,
+            "barcode": [],
+            "master_id": 0,
+            "master_url": null,
+            "uri": "/release/11483440-Jos-Lok-030",
+            "catno": "WR030",
+            "title": "Jos Lok - 030",
+            "thumb": "",
+            "cover_image": "",
+            "resource_url": "https://api.discogs.com/releases/11483440",
+            "community": {
+                "want": 2,
+                "have": 2
+            },
+            "format_quantity": 0,
+            "formats": [
+                {
+                    "name": "File",
+                    "qty": "3",
+                    "descriptions": [
+                        "WAV",
+                        "EP"
+                    ]
+                }
+            ]
+        },
+        {
+            "country": "Romania",
+            "year": "2025",
+            "format": [
+                "File",
+                "FLAC",
+                "EP"
+            ],
+            "label": [
+                "Welter Records"
+            ],
+            "type": "release",
+            "genre": [
+                "Electronic"
+            ],
+            "style": [
+                "Deep House",
+                "Techno"
+            ],
+            "id": 35631877,
+            "barcode": [],
+            "master_id": 0,
+            "master_url": null,
+            "uri": "/release/35631877-Atosi-WELTER269",
+            "catno": "WELTER269",
+            "title": "Atosi - [WELTER269]",
+            "thumb": "",
+            "cover_image": "",
+            "resource_url": "https://api.discogs.com/releases/35631877",
+            "community": {
+                "want": 0,
+                "have": 0
+            },
+            "format_quantity": 0,
+            "formats": [
+                {
+                    "name": "File",
+                    "qty": "4",
+                    "descriptions": [
+                        "FLAC",
+                        "EP"
+                    ]
+                }
+            ]
+        },
+        {
+            "country": "Romania",
+            "year": "2018",
+            "format": [
+                "File",
+                "WAV",
+                "EP"
+            ],
+            "label": [
+                "Welter Records"
+            ],
+            "type": "release",
+            "genre": [
+                "Electronic"
+            ],
+            "style": [
+                "Minimal",
+                "Techno",
+                "Minimal Techno"
+            ],
+            "id": 12799567,
+            "barcode": [],
+            "master_id": 0,
+            "master_url": null,
+            "uri": "/release/12799567-Francesco-Nikolai-070",
+            "catno": "WR070",
+            "title": "Francesco Nikolai - 070",
+            "thumb": "",
+            "cover_image": "",
+            "resource_url": "https://api.discogs.com/releases/12799567",
+            "community": {
+                "want": 4,
+                "have": 4
+            },
+            "format_quantity": 0,
+            "formats": [
+                {
+                    "name": "File",
+                    "qty": "3",
+                    "descriptions": [
+                        "WAV",
+                        "EP"
+                    ]
+                }
+            ]
+        },
+        {
+            "country": "Romania",
+            "year": "2018",
+            "format": [
+                "File",
+                "WAV",
+                "EP"
+            ],
+            "label": [
+                "Welter Records"
+            ],
+            "type": "release",
+            "genre": [
+                "Electronic"
+            ],
+            "style": [
+                "Minimal",
+                "Techno"
+            ],
+            "id": 11797762,
+            "barcode": [],
+            "master_id": 0,
+            "master_url": null,
+            "uri": "/release/11797762-Unknown-Artist-038",
+            "catno": "WR038",
+            "title": "Unknown Artist - 038",
+            "thumb": "",
+            "cover_image": "",
+            "resource_url": "https://api.discogs.com/releases/11797762",
+            "community": {
+                "want": 4,
+                "have": 2
+            },
+            "format_quantity": 0,
+            "formats": [
+                {
+                    "name": "File",
+                    "qty": "4",
+                    "descriptions": [
+                        "WAV",
+                        "EP"
+                    ]
+                }
+            ]
+        },
+        {
+            "country": "Romania",
+            "year": "2019",
+            "format": [
+                "File",
+                "WAV",
+                "EP"
+            ],
+            "label": [
+                "Welter Records"
+            ],
+            "type": "release",
+            "genre": [
+                "Electronic"
+            ],
+            "style": [
+                "Tech House",
+                "House"
+            ],
+            "id": 13582749,
+            "barcode": [],
+            "master_id": 0,
+            "master_url": null,
+            "uri": "/release/13582749-Veruh-088",
+            "catno": "WR088",
+            "title": "Veruh - 088",
+            "thumb": "",
+            "cover_image": "",
+            "resource_url": "https://api.discogs.com/releases/13582749",
+            "community": {
+                "want": 3,
+                "have": 2
+            },
+            "format_quantity": 0,
+            "formats": [
+                {
+                    "name": "File",
+                    "qty": "3",
+                    "descriptions": [
+                        "WAV",
+                        "EP"
+                    ]
+                }
+            ]
+        },
+        {
+            "country": "Romania",
+            "year": "2018",
+            "format": [
+                "File",
+                "WAV",
+                "EP"
+            ],
+            "label": [
+                "Welter Records"
+            ],
+            "type": "release",
+            "genre": [
+                "Electronic"
+            ],
+            "style": [
+                "Minimal",
+                "Techno"
+            ],
+            "id": 12124815,
+            "barcode": [],
+            "master_id": 0,
+            "master_url": null,
+            "uri": "/release/12124815-Franco-Motta-048",
+            "catno": "WR048",
+            "title": "Franco Motta (2) - 048",
+            "thumb": "",
+            "cover_image": "",
+            "resource_url": "https://api.discogs.com/releases/12124815",
+            "community": {
+                "want": 1,
+                "have": 2
+            },
+            "format_quantity": 0,
+            "formats": [
+                {
+                    "name": "File",
+                    "qty": "4",
+                    "descriptions": [
+                        "WAV",
+                        "EP"
+                    ]
+                }
+            ]
+        },
+        {
+            "country": "Romania",
+            "year": "2021",
+            "format": [
+                "File",
+                "FLAC",
+                "EP"
+            ],
+            "label": [
+                "Welter Records"
+            ],
+            "type": "release",
+            "genre": [
+                "Electronic"
+            ],
+            "style": [
+                "Minimal Techno"
+            ],
+            "id": 19626961,
+            "barcode": [],
+            "master_id": 0,
+            "master_url": null,
+            "uri": "/release/19626961-T%C3%B8T-183-EP",
+            "catno": "WELTER183",
+            "title": "T\u00f8T - 183 EP",
+            "thumb": "",
+            "cover_image": "",
+            "resource_url": "https://api.discogs.com/releases/19626961",
+            "community": {
+                "want": 0,
+                "have": 1
+            },
+            "format_quantity": 0,
+            "formats": [
+                {
+                    "name": "File",
+                    "qty": "4",
+                    "descriptions": [
+                        "FLAC",
+                        "EP"
+                    ]
+                }
+            ]
+        },
+        {
+            "country": "Romania",
+            "year": "2018",
+            "format": [
+                "File",
+                "WAV",
+                "EP"
+            ],
+            "label": [
+                "Welter Records"
+            ],
+            "type": "release",
+            "genre": [
+                "Electronic"
+            ],
+            "style": [
+                "Minimal",
+                "Techno",
+                "House"
+            ],
+            "id": 12146182,
+            "barcode": [],
+            "master_id": 0,
+            "master_url": null,
+            "uri": "/release/12146182-Octave-049",
+            "catno": "WR049",
+            "title": "Octave (10) - 049",
+            "thumb": "",
+            "cover_image": "",
+            "resource_url": "https://api.discogs.com/releases/12146182",
+            "community": {
+                "want": 4,
+                "have": 4
+            },
+            "format_quantity": 0,
+            "formats": [
+                {
+                    "name": "File",
+                    "qty": "3",
+                    "descriptions": [
+                        "WAV",
+                        "EP"
+                    ]
+                }
+            ]
+        },
+        {
+            "country": "Romania",
+            "year": "2017",
+            "format": [
+                "File",
+                "WAV",
+                "EP"
+            ],
+            "label": [
+                "Welter Records"
+            ],
+            "type": "release",
+            "genre": [
+                "Electronic"
+            ],
+            "style": [
+                "Minimal Techno"
+            ],
+            "id": 11258351,
+            "barcode": [],
+            "master_id": 0,
+            "master_url": null,
+            "uri": "/release/11258351-Root-024",
+            "catno": "WR024",
+            "title": "Root (21) - 024",
+            "thumb": "",
+            "cover_image": "",
+            "resource_url": "https://api.discogs.com/releases/11258351",
+            "community": {
+                "want": 11,
+                "have": 5
+            },
+            "format_quantity": 0,
+            "formats": [
+                {
+                    "name": "File",
+                    "qty": "3",
+                    "descriptions": [
+                        "WAV",
+                        "EP"
+                    ]
+                }
+            ]
+        },
+        {
+            "country": "Romania",
+            "year": "2017",
+            "format": [
+                "File",
+                "WAV",
+                "EP"
+            ],
+            "label": [
+                "Welter Records"
+            ],
+            "type": "release",
+            "genre": [
+                "Electronic"
+            ],
+            "style": [
+                "Minimal",
+                "Techno"
+            ],
+            "id": 11217892,
+            "barcode": [],
+            "master_id": 0,
+            "master_url": null,
+            "uri": "/release/11217892-Various-023",
+            "catno": "WR023",
+            "title": "Various - 023",
+            "thumb": "",
+            "cover_image": "",
+            "resource_url": "https://api.discogs.com/releases/11217892",
+            "community": {
+                "want": 11,
+                "have": 3
+            },
+            "format_quantity": 0,
+            "formats": [
+                {
+                    "name": "File",
+                    "qty": "5",
+                    "descriptions": [
+                        "WAV",
+                        "EP"
+                    ]
+                }
+            ]
+        },
+        {
+            "country": "Romania",
+            "year": "2021",
+            "format": [
+                "File",
+                "FLAC",
+                "EP"
+            ],
+            "label": [
+                "Welter Records"
+            ],
+            "type": "release",
+            "genre": [
+                "Electronic"
+            ],
+            "style": [
+                "Minimal",
+                "Deep House"
+            ],
+            "id": 20381434,
+            "barcode": [],
+            "master_id": 0,
+            "master_url": null,
+            "uri": "/release/20381434-Parallelian-191-EP",
+            "catno": "WELTER191",
+            "title": "Parallelian - 191 EP",
+            "thumb": "",
+            "cover_image": "",
+            "resource_url": "https://api.discogs.com/releases/20381434",
+            "community": {
+                "want": 0,
+                "have": 3
+            },
+            "format_quantity": 0,
+            "formats": [
+                {
+                    "name": "File",
+                    "qty": "2",
+                    "descriptions": [
+                        "FLAC",
+                        "EP"
+                    ]
+                }
+            ]
+        },
+        {
+            "country": "Romania",
+            "year": "2017",
+            "format": [
+                "File",
+                "WAV",
+                "EP"
+            ],
+            "label": [
+                "Welter Records"
+            ],
+            "type": "release",
+            "genre": [
+                "Electronic"
+            ],
+            "style": [
+                "Minimal",
+                "Techno"
+            ],
+            "id": 10637775,
+            "barcode": [],
+            "master_id": 0,
+            "master_url": null,
+            "uri": "/release/10637775-SNDR-011",
+            "catno": "WR011",
+            "title": "S.N.D.R - 011",
+            "thumb": "",
+            "cover_image": "",
+            "resource_url": "https://api.discogs.com/releases/10637775",
+            "community": {
+                "want": 1,
+                "have": 2
+            },
+            "format_quantity": 0,
+            "formats": [
+                {
+                    "name": "File",
+                    "qty": "4",
+                    "descriptions": [
+                        "WAV",
+                        "EP"
+                    ]
+                }
+            ]
+        },
+        {
+            "country": "Romania",
+            "year": "2018",
+            "format": [
+                "File",
+                "WAV",
+                "EP"
+            ],
+            "label": [
+                "Welter Records"
+            ],
+            "type": "release",
+            "genre": [
+                "Electronic"
+            ],
+            "style": [
+                "Minimal",
+                "Techno"
+            ],
+            "id": 12446693,
+            "barcode": [],
+            "master_id": 0,
+            "master_url": null,
+            "uri": "/release/12446693-Marcu-Rares-059",
+            "catno": "WR059",
+            "title": "Marcu Rares - 059",
+            "thumb": "",
+            "cover_image": "",
+            "resource_url": "https://api.discogs.com/releases/12446693",
+            "community": {
+                "want": 34,
+                "have": 6
+            },
+            "format_quantity": 0,
+            "formats": [
+                {
+                    "name": "File",
+                    "qty": "3",
+                    "descriptions": [
+                        "WAV",
+                        "EP"
+                    ]
+                }
+            ]
+        },
+        {
+            "country": "Romania",
+            "year": "2018",
+            "format": [
+                "File",
+                "WAV",
+                "EP"
+            ],
+            "label": [
+                "Welter Records"
+            ],
+            "type": "release",
+            "genre": [
+                "Electronic"
+            ],
+            "style": [
+                "Minimal",
+                "Techno"
+            ],
+            "id": 11655619,
+            "barcode": [],
+            "master_id": 0,
+            "master_url": null,
+            "uri": "/release/11655619-Hostox-034",
+            "catno": "WR034",
+            "title": "Hostox - 034",
+            "thumb": "",
+            "cover_image": "",
+            "resource_url": "https://api.discogs.com/releases/11655619",
+            "community": {
+                "want": 29,
+                "have": 6
+            },
+            "format_quantity": 0,
+            "formats": [
+                {
+                    "name": "File",
+                    "qty": "4",
+                    "descriptions": [
+                        "WAV",
+                        "EP"
+                    ]
+                }
+            ]
+        },
+        {
+            "country": "Romania",
+            "year": "2017",
+            "format": [
+                "File",
+                "WMV",
+                "EP"
+            ],
+            "label": [
+                "Welter Records"
+            ],
+            "type": "release",
+            "genre": [
+                "Electronic"
+            ],
+            "style": [
+                "Minimal",
+                "Techno"
+            ],
+            "id": 10547981,
+            "barcode": [],
+            "master_id": 0,
+            "master_url": null,
+            "uri": "/release/10547981-Guilherme-VAC-010",
+            "catno": "WR010",
+            "title": "Guilherme VAC - 010",
+            "thumb": "",
+            "cover_image": "",
+            "resource_url": "https://api.discogs.com/releases/10547981",
+            "community": {
+                "want": 2,
+                "have": 3
+            },
+            "format_quantity": 0,
+            "formats": [
+                {
+                    "name": "File",
+                    "qty": "4",
+                    "descriptions": [
+                        "WMV",
+                        "EP"
+                    ]
+                }
+            ]
+        },
+        {
+            "country": "Romania",
+            "year": "2017",
+            "format": [
+                "File",
+                "WAV",
+                "EP"
+            ],
+            "label": [
+                "Welter Records"
+            ],
+            "type": "release",
+            "genre": [
+                "Electronic"
+            ],
+            "style": [
+                "Minimal",
+                "Techno"
+            ],
+            "id": 10487115,
+            "barcode": [],
+            "master_id": 0,
+            "master_url": null,
+            "uri": "/release/10487115-Various-008",
+            "catno": "WR008",
+            "title": "Various - 008",
+            "thumb": "",
+            "cover_image": "",
+            "resource_url": "https://api.discogs.com/releases/10487115",
+            "community": {
+                "want": 0,
+                "have": 2
+            },
+            "format_quantity": 0,
+            "formats": [
+                {
+                    "name": "File",
+                    "qty": "4",
+                    "descriptions": [
+                        "WAV",
+                        "EP"
+                    ]
+                }
+            ]
+        },
+        {
+            "country": "Romania",
+            "year": "2021",
+            "format": [
+                "File",
+                "FLAC",
+                "EP"
+            ],
+            "label": [
+                "Welter Records"
+            ],
+            "type": "release",
+            "genre": [
+                "Electronic"
+            ],
+            "style": [
+                "Deep House"
+            ],
+            "id": 20381836,
+            "barcode": [],
+            "master_id": 0,
+            "master_url": null,
+            "uri": "/release/20381836-Liberal-IM-187-EP",
+            "catno": "WELTER187",
+            "title": "Liberal IM - 187 EP",
+            "thumb": "",
+            "cover_image": "",
+            "resource_url": "https://api.discogs.com/releases/20381836",
+            "community": {
+                "want": 0,
+                "have": 1
+            },
+            "format_quantity": 0,
+            "formats": [
+                {
+                    "name": "File",
+                    "qty": "4",
+                    "descriptions": [
+                        "FLAC",
+                        "EP"
+                    ]
+                }
+            ]
+        },
+        {
+            "country": "Romania",
+            "year": "2021",
+            "format": [
+                "File",
+                "FLAC",
+                "EP"
+            ],
+            "label": [
+                "Welter Records"
+            ],
+            "type": "release",
+            "genre": [
+                "Electronic"
+            ],
+            "style": [
+                "Deep House"
+            ],
+            "id": 20381785,
+            "barcode": [],
+            "master_id": 0,
+            "master_url": null,
+            "uri": "/release/20381785-Rosen-188-EP",
+            "catno": "WELTER188",
+            "title": "Rosen (5) - 188 EP",
+            "thumb": "",
+            "cover_image": "",
+            "resource_url": "https://api.discogs.com/releases/20381785",
+            "community": {
+                "want": 0,
+                "have": 1
+            },
+            "format_quantity": 0,
+            "formats": [
+                {
+                    "name": "File",
+                    "qty": "4",
+                    "descriptions": [
+                        "FLAC",
+                        "EP"
+                    ]
+                }
+            ]
+        },
+        {
+            "country": "Romania",
+            "year": "2018",
+            "format": [
+                "File",
+                "WAV",
+                "EP"
+            ],
+            "label": [
+                "Welter Records"
+            ],
+            "type": "release",
+            "genre": [
+                "Electronic"
+            ],
+            "style": [
+                "Minimal",
+                "Techno"
+            ],
+            "id": 12270875,
+            "barcode": [],
+            "master_id": 0,
+            "master_url": null,
+            "uri": "/release/12270875-Ivan-Fernandez-053",
+            "catno": "WR053",
+            "title": "Ivan Fernandez (4) - 053",
+            "thumb": "",
+            "cover_image": "",
+            "resource_url": "https://api.discogs.com/releases/12270875",
+            "community": {
+                "want": 3,
+                "have": 3
+            },
+            "format_quantity": 0,
+            "formats": [
+                {
+                    "name": "File",
+                    "qty": "3",
+                    "descriptions": [
+                        "WAV",
+                        "EP"
+                    ]
+                }
+            ]
+        },
+        {
+            "country": "Romania",
+            "year": "2018",
+            "format": [
+                "File",
+                "WAV",
+                "EP"
+            ],
+            "label": [
+                "Welter Records"
+            ],
+            "type": "release",
+            "genre": [
+                "Electronic"
+            ],
+            "style": [
+                "Minimal Techno",
+                "Tech House"
+            ],
+            "id": 11728912,
+            "barcode": [],
+            "master_id": 0,
+            "master_url": null,
+            "uri": "/release/11728912-Agar-036",
+            "catno": "WR036",
+            "title": "Agar (3) - 036",
+            "thumb": "",
+            "cover_image": "",
+            "resource_url": "https://api.discogs.com/releases/11728912",
+            "community": {
+                "want": 2,
+                "have": 3
+            },
+            "format_quantity": 0,
+            "formats": [
+                {
+                    "name": "File",
+                    "qty": "4",
+                    "descriptions": [
+                        "WAV",
+                        "EP"
+                    ]
+                }
+            ]
+        },
+        {
+            "country": "Romania",
+            "year": "2018",
+            "format": [
+                "File",
+                "WAV",
+                "EP"
+            ],
+            "label": [
+                "Welter Records"
+            ],
+            "type": "release",
+            "genre": [
+                "Electronic"
+            ],
+            "style": [
+                "Minimal",
+                "Techno"
+            ],
+            "id": 12323310,
+            "barcode": [],
+            "master_id": 0,
+            "master_url": null,
+            "uri": "/release/12323310-Alex-Sfetcu-055",
+            "catno": "WR055",
+            "title": "Alex Sfetcu - 055",
+            "thumb": "",
+            "cover_image": "",
+            "resource_url": "https://api.discogs.com/releases/12323310",
+            "community": {
+                "want": 3,
+                "have": 2
+            },
+            "format_quantity": 0,
+            "formats": [
+                {
+                    "name": "File",
+                    "qty": "3",
+                    "descriptions": [
+                        "WAV",
+                        "EP"
+                    ]
+                }
+            ]
+        },
+        {
+            "country": "Romania",
+            "year": "2018",
+            "format": [
+                "File",
+                "WAV",
+                "EP"
+            ],
+            "label": [
+                "Welter Records"
+            ],
+            "type": "release",
+            "genre": [
+                "Electronic"
+            ],
+            "style": [
+                "Minimal",
+                "Techno"
+            ],
+            "id": 12189073,
+            "barcode": [],
+            "master_id": 0,
+            "master_url": null,
+            "uri": "/release/12189073-Verzila-050",
+            "catno": "WR050",
+            "title": "Verzila - 050",
+            "thumb": "",
+            "cover_image": "",
+            "resource_url": "https://api.discogs.com/releases/12189073",
+            "community": {
+                "want": 2,
+                "have": 2
+            },
+            "format_quantity": 0,
+            "formats": [
+                {
+                    "name": "File",
+                    "qty": "3",
+                    "descriptions": [
+                        "WAV",
+                        "EP"
+                    ]
+                }
+            ]
+        },
+        {
+            "country": "Romania",
+            "year": "2018",
+            "format": [
+                "File",
+                "WAV",
+                "EP"
+            ],
+            "label": [
+                "Welter Records"
+            ],
+            "type": "release",
+            "genre": [
+                "Electronic"
+            ],
+            "style": [
+                "Minimal",
+                "Techno"
+            ],
+            "id": 12025577,
+            "barcode": [],
+            "master_id": 0,
+            "master_url": null,
+            "uri": "/release/12025577-Millidiu-045",
+            "catno": "WR045",
+            "title": "Millidiu - 045",
+            "thumb": "",
+            "cover_image": "",
+            "resource_url": "https://api.discogs.com/releases/12025577",
+            "community": {
+                "want": 1,
+                "have": 2
+            },
+            "format_quantity": 0,
+            "formats": [
+                {
+                    "name": "File",
+                    "qty": "4",
+                    "descriptions": [
+                        "WAV",
+                        "EP"
+                    ]
+                }
+            ]
+        },
+        {
+            "country": "Romania",
+            "year": "2018",
+            "format": [
+                "File",
+                "WAV",
+                "EP"
+            ],
+            "label": [
+                "Welter Records"
+            ],
+            "type": "release",
+            "genre": [
+                "Electronic"
+            ],
+            "style": [
+                "Minimal",
+                "Techno"
+            ],
+            "id": 11763495,
+            "barcode": [],
+            "master_id": 0,
+            "master_url": null,
+            "uri": "/release/11763495-Ceezal-037",
+            "catno": "WR037",
+            "title": "Ceezal - 037",
+            "thumb": "",
+            "cover_image": "",
+            "resource_url": "https://api.discogs.com/releases/11763495",
+            "community": {
+                "want": 2,
+                "have": 4
+            },
+            "format_quantity": 0,
+            "formats": [
+                {
+                    "name": "File",
+                    "qty": "3",
+                    "descriptions": [
+                        "WAV",
+                        "EP"
+                    ]
+                }
+            ]
+        },
+        {
+            "country": "Romania",
+            "year": "2018",
+            "format": [
+                "File",
+                "WAV",
+                "EP"
+            ],
+            "label": [
+                "Welter Records"
+            ],
+            "type": "release",
+            "genre": [
+                "Electronic"
+            ],
+            "style": [
+                "Minimal",
+                "Techno",
+                "Minimal Techno"
+            ],
+            "id": 12777246,
+            "barcode": [],
+            "master_id": 0,
+            "master_url": null,
+            "uri": "/release/12777246-Kpsh-066",
+            "catno": "WR066",
+            "title": "Kpsh - 066",
+            "thumb": "",
+            "cover_image": "",
+            "resource_url": "https://api.discogs.com/releases/12777246",
+            "community": {
+                "want": 1,
+                "have": 4
+            },
+            "format_quantity": 0,
+            "formats": [
+                {
+                    "name": "File",
+                    "qty": "4",
+                    "descriptions": [
+                        "WAV",
+                        "EP"
+                    ]
+                }
+            ]
+        },
+        {
+            "country": "Romania",
+            "year": "2018",
+            "format": [
+                "File",
+                "WAV",
+                "EP"
+            ],
+            "label": [
+                "Welter Records"
+            ],
+            "type": "release",
+            "genre": [
+                "Electronic"
+            ],
+            "style": [
+                "Minimal",
+                "Techno",
+                "Minimal Techno"
+            ],
+            "id": 12777156,
+            "barcode": [],
+            "master_id": 0,
+            "master_url": null,
+            "uri": "/release/12777156-Ozak-060",
+            "catno": "WR060",
+            "title": "Ozak - 060",
+            "thumb": "",
+            "cover_image": "",
+            "resource_url": "https://api.discogs.com/releases/12777156",
+            "community": {
+                "want": 1,
+                "have": 4
+            },
+            "format_quantity": 0,
+            "formats": [
+                {
+                    "name": "File",
+                    "qty": "3",
+                    "descriptions": [
+                        "WAV",
+                        "EP"
+                    ]
+                }
+            ]
+        },
+        {
+            "country": "Romania",
+            "year": "2018",
+            "format": [
+                "File",
+                "WAV",
+                "EP"
+            ],
+            "label": [
+                "Welter Records"
+            ],
+            "type": "release",
+            "genre": [
+                "Electronic"
+            ],
+            "style": [
+                "Minimal",
+                "Techno",
+                "Minimal Techno"
+            ],
+            "id": 12820143,
+            "barcode": [],
+            "master_id": 0,
+            "master_url": null,
+            "uri": "/release/12820143-Deepzana-071",
+            "catno": "WR071",
+            "title": "Deepzana - 071",
+            "thumb": "",
+            "cover_image": "",
+            "resource_url": "https://api.discogs.com/releases/12820143",
+            "community": {
+                "want": 1,
+                "have": 3
+            },
+            "format_quantity": 0,
+            "formats": [
+                {
+                    "name": "File",
+                    "qty": "3",
+                    "descriptions": [
+                        "WAV",
+                        "EP"
+                    ]
+                }
+            ]
+        },
+        {
+            "country": "Romania",
+            "year": "2018",
+            "format": [
+                "File",
+                "WAV",
+                "EP"
+            ],
+            "label": [
+                "Welter Records"
+            ],
+            "type": "release",
+            "genre": [
+                "Electronic"
+            ],
+            "style": [
+                "Minimal",
+                "Techno"
+            ],
+            "id": 11449157,
+            "barcode": [],
+            "master_id": 0,
+            "master_url": null,
+            "uri": "/release/11449157-Various-029",
+            "catno": "WR029",
+            "title": "Various - 029",
+            "thumb": "",
+            "cover_image": "",
+            "resource_url": "https://api.discogs.com/releases/11449157",
+            "community": {
+                "want": 1,
+                "have": 3
+            },
+            "format_quantity": 0,
+            "formats": [
+                {
+                    "name": "File",
+                    "qty": "4",
+                    "descriptions": [
+                        "WAV",
+                        "EP"
+                    ]
+                }
+            ]
+        },
+        {
+            "country": "Romania",
+            "year": "2021",
+            "format": [
+                "File",
+                "FLAC",
+                "EP"
+            ],
+            "label": [
+                "Welter Records"
+            ],
+            "type": "release",
+            "genre": [
+                "Electronic"
+            ],
+            "style": [
+                "Deep House",
+                "Minimal"
+            ],
+            "id": 20381470,
+            "barcode": [],
+            "master_id": 0,
+            "master_url": null,
+            "uri": "/release/20381470-Yassir-El-Akid-190-EP",
+            "catno": "WELTER190",
+            "title": "Yassir El Akid - 190 EP",
+            "thumb": "",
+            "cover_image": "",
+            "resource_url": "https://api.discogs.com/releases/20381470",
+            "community": {
+                "want": 0,
+                "have": 3
+            },
+            "format_quantity": 0,
+            "formats": [
+                {
+                    "name": "File",
+                    "qty": "2",
+                    "descriptions": [
+                        "FLAC",
+                        "EP"
+                    ]
+                }
+            ]
+        },
+        {
+            "country": "Romania",
+            "year": "2018",
+            "format": [
+                "File",
+                "WAV",
+                "EP"
+            ],
+            "label": [
+                "Welter Records"
+            ],
+            "type": "release",
+            "genre": [
+                "Electronic"
+            ],
+            "style": [
+                "Minimal",
+                "Techno"
+            ],
+            "id": 12091319,
+            "barcode": [],
+            "master_id": 0,
+            "master_url": null,
+            "uri": "/release/12091319-Adam-Yoz-047",
+            "catno": "WR047",
+            "title": "Adam Yoz - 047",
+            "thumb": "",
+            "cover_image": "",
+            "resource_url": "https://api.discogs.com/releases/12091319",
+            "community": {
+                "want": 1,
+                "have": 2
+            },
+            "format_quantity": 0,
+            "formats": [
+                {
+                    "name": "File",
+                    "qty": "3",
+                    "descriptions": [
+                        "WAV",
+                        "EP"
+                    ]
+                }
+            ]
+        },
+        {
+            "country": "Romania",
+            "year": "2017",
+            "format": [
+                "File",
+                "WAV",
+                "EP"
+            ],
+            "label": [
+                "Welter Records"
+            ],
+            "type": "release",
+            "genre": [
+                "Electronic"
+            ],
+            "style": [
+                "Minimal",
+                "Techno"
+            ],
+            "id": 10295522,
+            "barcode": [],
+            "master_id": 0,
+            "master_url": null,
+            "uri": "/release/10295522-Various-002",
+            "catno": "WR002",
+            "title": "Various - 002",
+            "thumb": "",
+            "cover_image": "",
+            "resource_url": "https://api.discogs.com/releases/10295522",
+            "community": {
+                "want": 0,
+                "have": 2
+            },
+            "format_quantity": 0,
+            "formats": [
+                {
+                    "name": "File",
+                    "qty": "4",
+                    "descriptions": [
+                        "WAV",
+                        "EP"
+                    ]
+                }
+            ]
+        },
+        {
+            "country": "Romania",
+            "year": "2017",
+            "format": [
+                "File",
+                "WAV",
+                "EP"
+            ],
+            "label": [
+                "Welter Records"
+            ],
+            "type": "release",
+            "genre": [
+                "Electronic"
+            ],
+            "style": [
+                "Minimal",
+                "Techno"
+            ],
+            "id": 10459275,
+            "barcode": [],
+            "master_id": 0,
+            "master_url": null,
+            "uri": "/release/10459275-Various-007",
+            "catno": "WR007",
+            "title": "Various - 007",
+            "thumb": "",
+            "cover_image": "",
+            "resource_url": "https://api.discogs.com/releases/10459275",
+            "community": {
+                "want": 22,
+                "have": 6
+            },
+            "format_quantity": 0,
+            "formats": [
+                {
+                    "name": "File",
+                    "qty": "4",
+                    "descriptions": [
+                        "WAV",
+                        "EP"
+                    ]
+                }
+            ]
+        },
+        {
+            "country": "Romania",
+            "year": "2018",
+            "format": [
+                "File",
+                "WAV",
+                "EP"
+            ],
+            "label": [
+                "Welter Records"
+            ],
+            "type": "release",
+            "genre": [
+                "Electronic"
+            ],
+            "style": [
+                "Minimal",
+                "Techno"
+            ],
+            "id": 12362483,
+            "barcode": [],
+            "master_id": 0,
+            "master_url": null,
+            "uri": "/release/12362483-Havvoc-056",
+            "catno": "WR056",
+            "title": "Havvoc - 056",
+            "thumb": "",
+            "cover_image": "",
+            "resource_url": "https://api.discogs.com/releases/12362483",
+            "community": {
+                "want": 4,
+                "have": 5
+            },
+            "format_quantity": 0,
+            "formats": [
+                {
+                    "name": "File",
+                    "qty": "4",
+                    "descriptions": [
+                        "WAV",
+                        "EP"
+                    ]
+                }
+            ]
+        },
+        {
+            "country": "Romania",
+            "year": "2018",
+            "format": [
+                "File",
+                "WAV",
+                "EP"
+            ],
+            "label": [
+                "Welter Records"
+            ],
+            "type": "release",
+            "genre": [
+                "Electronic"
+            ],
+            "style": [
+                "Minimal",
+                "Techno",
+                "Minimal Techno"
+            ],
+            "id": 12777242,
+            "barcode": [],
+            "master_id": 0,
+            "master_url": null,
+            "uri": "/release/12777242-Hans-Moeckli-065",
+            "catno": "WR065",
+            "title": "Hans Moeckli - 065",
+            "thumb": "",
+            "cover_image": "",
+            "resource_url": "https://api.discogs.com/releases/12777242",
+            "community": {
+                "want": 1,
+                "have": 5
+            },
+            "format_quantity": 0,
+            "formats": [
+                {
+                    "name": "File",
+                    "qty": "3",
+                    "descriptions": [
+                        "WAV",
+                        "EP"
+                    ]
+                }
+            ]
+        },
+        {
+            "country": "Romania",
+            "year": "2018",
+            "format": [
+                "File",
+                "WAV",
+                "EP"
+            ],
+            "label": [
+                "Welter Records"
+            ],
+            "type": "release",
+            "genre": [
+                "Electronic"
+            ],
+            "style": [
+                "Minimal",
+                "Techno",
+                "Minimal Techno"
+            ],
+            "id": 12777172,
+            "barcode": [],
+            "master_id": 0,
+            "master_url": null,
+            "uri": "/release/12777172-Schime-061",
+            "catno": "WR061",
+            "title": "Schime - 061",
+            "thumb": "",
+            "cover_image": "",
+            "resource_url": "https://api.discogs.com/releases/12777172",
+            "community": {
+                "want": 1,
+                "have": 5
+            },
+            "format_quantity": 0,
+            "formats": [
+                {
+                    "name": "File",
+                    "qty": "5",
+                    "descriptions": [
+                        "WAV",
+                        "EP"
+                    ]
+                }
+            ]
+        },
+        {
+            "country": "Romania",
+            "year": "2017",
+            "format": [
+                "File",
+                "WAV",
+                "EP"
+            ],
+            "label": [
+                "Welter Records"
+            ],
+            "type": "release",
+            "genre": [
+                "Electronic"
+            ],
+            "style": [
+                "Minimal",
+                "Techno"
+            ],
+            "id": 10425061,
+            "barcode": [],
+            "master_id": 0,
+            "master_url": null,
+            "uri": "/release/10425061-Various-006",
+            "catno": "WR006",
+            "title": "Various - 006",
+            "thumb": "",
+            "cover_image": "",
+            "resource_url": "https://api.discogs.com/releases/10425061",
+            "community": {
+                "want": 2,
+                "have": 3
+            },
+            "format_quantity": 0,
+            "formats": [
+                {
+                    "name": "File",
+                    "qty": "4",
+                    "descriptions": [
+                        "WAV",
+                        "EP"
+                    ]
+                }
+            ]
+        },
+        {
+            "country": "Romania",
+            "year": "2018",
+            "format": [
+                "File",
+                "WAV",
+                "EP"
+            ],
+            "label": [
+                "Welter Records"
+            ],
+            "type": "release",
+            "genre": [
+                "Electronic"
+            ],
+            "style": [
+                "Minimal",
+                "Techno"
+            ],
+            "id": 11867300,
+            "barcode": [],
+            "master_id": 0,
+            "master_url": null,
+            "uri": "/release/11867300-Hoff-040",
+            "catno": "WR040",
+            "title": "Hoff (5) - 040",
+            "thumb": "",
+            "cover_image": "",
+            "resource_url": "https://api.discogs.com/releases/11867300",
+            "community": {
+                "want": 1,
+                "have": 3
+            },
+            "format_quantity": 0,
+            "formats": [
+                {
+                    "name": "File",
+                    "qty": "4",
+                    "descriptions": [
+                        "WAV",
+                        "EP"
+                    ]
+                }
+            ]
+        },
+        {
+            "country": "Romania",
+            "year": "2017",
+            "format": [
+                "File",
+                "WAV",
+                "EP"
+            ],
+            "label": [
+                "Welter Records"
+            ],
+            "type": "release",
+            "genre": [
+                "Electronic"
+            ],
+            "style": [
+                "Minimal",
+                "Techno"
+            ],
+            "id": 10666331,
+            "barcode": [],
+            "master_id": 0,
+            "master_url": null,
+            "uri": "/release/10666331-Various-012",
+            "catno": "WR012",
+            "title": "Various - 012",
+            "thumb": "",
+            "cover_image": "",
+            "resource_url": "https://api.discogs.com/releases/10666331",
+            "community": {
+                "want": 6,
+                "have": 2
+            },
+            "format_quantity": 0,
+            "formats": [
+                {
+                    "name": "File",
+                    "qty": "4",
+                    "descriptions": [
+                        "WAV",
+                        "EP"
+                    ]
+                }
+            ]
+        },
+        {
+            "country": "Romania",
+            "year": "2021",
+            "format": [
+                "File",
+                "FLAC",
+                "EP"
+            ],
+            "label": [
+                "Welter Records"
+            ],
+            "type": "release",
+            "genre": [
+                "Electronic"
+            ],
+            "style": [
+                "Deep House"
+            ],
+            "id": 20381989,
+            "barcode": [],
+            "master_id": 0,
+            "master_url": null,
+            "uri": "/release/20381989-First-For-Nieto-185-EP",
+            "catno": "WELTER185",
+            "title": "First For Nieto - 185 EP",
+            "thumb": "",
+            "cover_image": "",
+            "resource_url": "https://api.discogs.com/releases/20381989",
+            "community": {
+                "want": 0,
+                "have": 0
+            },
+            "format_quantity": 0,
+            "formats": [
+                {
+                    "name": "File",
+                    "qty": "3",
+                    "descriptions": [
+                        "FLAC",
+                        "EP"
+                    ]
+                }
+            ]
+        },
+        {
+            "country": "Romania",
+            "year": "2018",
+            "format": [
+                "File",
+                "WAV",
+                "EP"
+            ],
+            "label": [
+                "Welter Records"
+            ],
+            "type": "release",
+            "genre": [
+                "Electronic"
+            ],
+            "style": [
+                "Minimal",
+                "Techno",
+                "Minimal Techno"
+            ],
+            "id": 12777233,
+            "barcode": [],
+            "master_id": 0,
+            "master_url": null,
+            "uri": "/release/12777233-Ezra-Brezina-064",
+            "catno": "WR064",
+            "title": "Ezra Brezina - 064",
+            "thumb": "",
+            "cover_image": "",
+            "resource_url": "https://api.discogs.com/releases/12777233",
+            "community": {
+                "want": 1,
+                "have": 4
+            },
+            "format_quantity": 0,
+            "formats": [
+                {
+                    "name": "File",
+                    "qty": "4",
+                    "descriptions": [
+                        "WAV",
+                        "EP"
+                    ]
+                }
+            ]
+        },
+        {
+            "country": "Romania",
+            "year": "2017",
+            "format": [
+                "File",
+                "WAV",
+                "EP"
+            ],
+            "label": [
+                "Welter Records"
+            ],
+            "type": "release",
+            "genre": [
+                "Electronic"
+            ],
+            "style": [
+                "Minimal",
+                "Techno"
+            ],
+            "id": 11187949,
+            "barcode": [],
+            "master_id": 0,
+            "master_url": null,
+            "uri": "/release/11187949-Jnorton-022",
+            "catno": "WR022",
+            "title": "J.norton - 022",
+            "thumb": "",
+            "cover_image": "",
+            "resource_url": "https://api.discogs.com/releases/11187949",
+            "community": {
+                "want": 3,
+                "have": 3
+            },
+            "format_quantity": 0,
+            "formats": [
+                {
+                    "name": "File",
+                    "qty": "3",
+                    "descriptions": [
+                        "WAV",
+                        "EP"
+                    ]
+                }
+            ]
+        },
+        {
+            "country": "Romania",
+            "year": "2018",
+            "format": [
+                "File",
+                "WAV",
+                "EP"
+            ],
+            "label": [
+                "Welter Records"
+            ],
+            "type": "release",
+            "genre": [
+                "Electronic"
+            ],
+            "style": [
+                "Minimal",
+                "Techno"
+            ],
+            "id": 11412758,
+            "barcode": [],
+            "master_id": 0,
+            "master_url": null,
+            "uri": "/release/11412758-Rochette-028",
+            "catno": "WR028",
+            "title": "Rochette - 028",
+            "thumb": "",
+            "cover_image": "",
+            "resource_url": "https://api.discogs.com/releases/11412758",
+            "community": {
+                "want": 2,
+                "have": 3
+            },
+            "format_quantity": 0,
+            "formats": [
+                {
+                    "name": "File",
+                    "qty": "3",
+                    "descriptions": [
+                        "WAV",
+                        "EP"
+                    ]
+                }
+            ]
+        },
+        {
+            "country": "Romania",
+            "year": "2018",
+            "format": [
+                "File",
+                "WAV",
+                "EP"
+            ],
+            "label": [
+                "Welter Records"
+            ],
+            "type": "release",
+            "genre": [
+                "Electronic"
+            ],
+            "style": [
+                "Minimal",
+                "Techno"
+            ],
+            "id": 12382924,
+            "barcode": [],
+            "master_id": 0,
+            "master_url": null,
+            "uri": "/release/12382924-Nicolas-Cespedes-057",
+            "catno": "WR057",
+            "title": "Nicolas Cespedes - 057",
+            "thumb": "",
+            "cover_image": "",
+            "resource_url": "https://api.discogs.com/releases/12382924",
+            "community": {
+                "want": 1,
+                "have": 3
+            },
+            "format_quantity": 0,
+            "formats": [
+                {
+                    "name": "File",
+                    "qty": "4",
+                    "descriptions": [
+                        "WAV",
+                        "EP"
+                    ]
+                }
+            ]
+        },
+        {
+            "country": "Romania",
+            "year": "2017",
+            "format": [
+                "File",
+                "WAV",
+                "EP"
+            ],
+            "label": [
+                "Welter Records"
+            ],
+            "type": "release",
+            "genre": [
+                "Electronic"
+            ],
+            "style": [
+                "Minimal",
+                "Techno"
+            ],
+            "id": 10763261,
+            "barcode": [],
+            "master_id": 0,
+            "master_url": null,
+            "uri": "/release/10763261-Mulov-015",
+            "catno": "WR015",
+            "title": "Mulov - 015",
+            "thumb": "",
+            "cover_image": "",
+            "resource_url": "https://api.discogs.com/releases/10763261",
+            "community": {
+                "want": 5,
+                "have": 2
+            },
+            "format_quantity": 0,
+            "formats": [
+                {
+                    "name": "File",
+                    "qty": "4",
+                    "descriptions": [
+                        "WAV",
+                        "EP"
+                    ]
+                }
+            ]
+        },
+        {
+            "country": "Romania",
+            "year": "2017",
+            "format": [
+                "File",
+                "WAV",
+                "EP"
+            ],
+            "label": [
+                "Welter Records"
+            ],
+            "type": "release",
+            "genre": [
+                "Electronic"
+            ],
+            "style": [
+                "Minimal",
+                "Techno"
+            ],
+            "id": 10392705,
+            "barcode": [],
+            "master_id": 0,
+            "master_url": null,
+            "uri": "/release/10392705-Various-005",
+            "catno": "WR005",
+            "title": "Various - 005",
+            "thumb": "",
+            "cover_image": "",
+            "resource_url": "https://api.discogs.com/releases/10392705",
+            "community": {
+                "want": 1,
+                "have": 2
+            },
+            "format_quantity": 0,
+            "formats": [
+                {
+                    "name": "File",
+                    "qty": "4",
+                    "descriptions": [
+                        "WAV",
+                        "EP"
+                    ]
+                }
+            ]
+        },
+        {
+            "country": "Romania",
+            "year": "2017",
+            "format": [
+                "File",
+                "WAV",
+                "EP"
+            ],
+            "label": [
+                "Welter Records"
+            ],
+            "type": "release",
+            "genre": [
+                "Electronic"
+            ],
+            "style": [
+                "Minimal",
+                "Techno",
+                "House"
+            ],
+            "id": 10515954,
+            "barcode": [],
+            "master_id": 0,
+            "master_url": null,
+            "uri": "/release/10515954-Various-009",
+            "catno": "WR009",
+            "title": "Various - 009",
+            "thumb": "",
+            "cover_image": "",
+            "resource_url": "https://api.discogs.com/releases/10515954",
+            "community": {
+                "want": 26,
+                "have": 6
+            },
+            "format_quantity": 0,
+            "formats": [
+                {
+                    "name": "File",
+                    "qty": "5",
+                    "descriptions": [
+                        "WAV",
+                        "EP"
+                    ]
+                }
+            ]
+        },
+        {
+            "country": "Romania",
+            "year": "2018",
+            "format": [
+                "File",
+                "WAV",
+                "EP"
+            ],
+            "label": [
+                "Welter Records"
+            ],
+            "type": "release",
+            "genre": [
+                "Electronic"
+            ],
+            "style": [
+                "Minimal",
+                "Techno",
+                "Minimal Techno"
+            ],
+            "id": 12777272,
+            "barcode": [],
+            "master_id": 0,
+            "master_url": null,
+            "uri": "/release/12777272-Son-of-Elita-068",
+            "catno": "WR068",
+            "title": "Son of Elita - 068",
+            "thumb": "",
+            "cover_image": "",
+            "resource_url": "https://api.discogs.com/releases/12777272",
+            "community": {
+                "want": 1,
+                "have": 4
+            },
+            "format_quantity": 0,
+            "formats": [
+                {
+                    "name": "File",
+                    "qty": "3",
+                    "descriptions": [
+                        "WAV",
+                        "EP"
+                    ]
+                }
+            ]
+        },
+        {
+            "country": "Romania",
+            "year": "2018",
+            "format": [
+                "File",
+                "WAV",
+                "EP"
+            ],
+            "label": [
+                "Welter Records"
+            ],
+            "type": "release",
+            "genre": [
+                "Electronic"
+            ],
+            "style": [
+                "Minimal",
+                "Techno"
+            ],
+            "id": 12236352,
+            "barcode": [],
+            "master_id": 0,
+            "master_url": null,
+            "uri": "/release/12236352-Type-B-052",
+            "catno": "WR052",
+            "title": "Type B. - 052",
+            "thumb": "",
+            "cover_image": "",
+            "resource_url": "https://api.discogs.com/releases/12236352",
+            "community": {
+                "want": 1,
+                "have": 3
+            },
+            "format_quantity": 0,
+            "formats": [
+                {
+                    "name": "File",
+                    "qty": "3",
+                    "descriptions": [
+                        "WAV",
+                        "EP"
+                    ]
+                }
+            ]
+        },
+        {
+            "country": "Romania",
+            "year": "2017",
+            "format": [
+                "File",
+                "WAV",
+                "EP"
+            ],
+            "label": [
+                "Welter Records"
+            ],
+            "type": "release",
+            "genre": [
+                "Electronic"
+            ],
+            "style": [
+                "Minimal",
+                "Techno"
+            ],
+            "id": 10991121,
+            "barcode": [],
+            "master_id": 0,
+            "master_url": null,
+            "uri": "/release/10991121-Various-019",
+            "catno": "WR019",
+            "title": "Various - 019",
+            "thumb": "",
+            "cover_image": "",
+            "resource_url": "https://api.discogs.com/releases/10991121",
+            "community": {
+                "want": 1,
+                "have": 3
+            },
+            "format_quantity": 0,
+            "formats": [
+                {
+                    "name": "File",
+                    "qty": "5",
+                    "descriptions": [
+                        "WAV",
+                        "EP"
+                    ]
+                }
+            ]
+        },
+        {
+            "country": "Romania",
+            "year": "2021",
+            "format": [
+                "File",
+                "FLAC",
+                "EP"
+            ],
+            "label": [
+                "Welter Records"
+            ],
+            "type": "release",
+            "genre": [
+                "Electronic"
+            ],
+            "style": [
+                "Deep House"
+            ],
+            "id": 20381878,
+            "barcode": [],
+            "master_id": 0,
+            "master_url": null,
+            "uri": "/release/20381878-TzBz-186-EP",
+            "catno": "WELTER186",
+            "title": "TzBz - 186 EP",
+            "thumb": "",
+            "cover_image": "",
+            "resource_url": "https://api.discogs.com/releases/20381878",
+            "community": {
+                "want": 1,
+                "have": 0
+            },
+            "format_quantity": 0,
+            "formats": [
+                {
+                    "name": "File",
+                    "qty": "4",
+                    "descriptions": [
+                        "FLAC",
+                        "EP"
+                    ]
+                }
+            ]
+        },
+        {
+            "country": "Romania",
+            "year": "2017",
+            "format": [
+                "File",
+                "WAV",
+                "EP"
+            ],
+            "label": [
+                "Welter Records"
+            ],
+            "type": "release",
+            "genre": [
+                "Electronic"
+            ],
+            "style": [
+                "Minimal",
+                "Techno"
+            ],
+            "id": 11325878,
+            "barcode": [],
+            "master_id": 0,
+            "master_url": null,
+            "uri": "/release/11325878-Various-Christmas-at-Welter-01",
+            "catno": "CAW01",
+            "title": "Various - Christmas at Welter 01",
+            "thumb": "",
+            "cover_image": "",
+            "resource_url": "https://api.discogs.com/releases/11325878",
+            "community": {
+                "want": 12,
+                "have": 5
+            },
+            "format_quantity": 0,
+            "formats": [
+                {
+                    "name": "File",
+                    "qty": "18",
+                    "descriptions": [
+                        "WAV",
+                        "EP"
+                    ]
+                }
+            ]
+        },
+        {
+            "country": "Romania",
+            "year": "2018",
+            "format": [
+                "File",
+                "WAV",
+                "EP"
+            ],
+            "label": [
+                "Welter Records"
+            ],
+            "type": "release",
+            "genre": [
+                "Electronic"
+            ],
+            "style": [
+                "Minimal",
+                "Techno",
+                "Minimal Techno"
+            ],
+            "id": 12777189,
+            "barcode": [],
+            "master_id": 0,
+            "master_url": null,
+            "uri": "/release/12777189-Monolog-062",
+            "catno": "WR062",
+            "title": "Monolog (8) - 062",
+            "thumb": "",
+            "cover_image": "",
+            "resource_url": "https://api.discogs.com/releases/12777189",
+            "community": {
+                "want": 1,
+                "have": 4
+            },
+            "format_quantity": 0,
+            "formats": [
+                {
+                    "name": "File",
+                    "qty": "4",
+                    "descriptions": [
+                        "WAV",
+                        "EP"
+                    ]
+                }
+            ]
+        },
+        {
+            "country": "Romania",
+            "year": "2017",
+            "format": [
+                "File",
+                "WAV",
+                "EP"
+            ],
+            "label": [
+                "Welter Records"
+            ],
+            "type": "release",
+            "genre": [
+                "Electronic"
+            ],
+            "style": [
+                "Minimal",
+                "Techno"
+            ],
+            "id": 10948086,
+            "barcode": [],
+            "master_id": 0,
+            "master_url": null,
+            "uri": "/release/10948086-Theef-018",
+            "catno": "WR018",
+            "title": "Theef (2) - 018",
+            "thumb": "",
+            "cover_image": "",
+            "resource_url": "https://api.discogs.com/releases/10948086",
+            "community": {
+                "want": 5,
+                "have": 3
+            },
+            "format_quantity": 0,
+            "formats": [
+                {
+                    "name": "File",
+                    "qty": "5",
+                    "descriptions": [
+                        "WAV",
+                        "EP"
+                    ]
+                }
+            ]
+        },
+        {
+            "country": "Romania",
+            "year": "2018",
+            "format": [
+                "File",
+                "WAV",
+                "EP"
+            ],
+            "label": [
+                "Welter Records"
+            ],
+            "type": "release",
+            "genre": [
+                "Electronic"
+            ],
+            "style": [
+                "Minimal",
+                "Techno"
+            ],
+            "id": 11550199,
+            "barcode": [],
+            "master_id": 0,
+            "master_url": null,
+            "uri": "/release/11550199-Ian-R-031",
+            "catno": "WR031",
+            "title": "Ian R - 031",
+            "thumb": "",
+            "cover_image": "",
+            "resource_url": "https://api.discogs.com/releases/11550199",
+            "community": {
+                "want": 3,
+                "have": 3
+            },
+            "format_quantity": 0,
+            "formats": [
+                {
+                    "name": "File",
+                    "qty": "3",
+                    "descriptions": [
+                        "WAV",
+                        "EP"
+                    ]
+                }
+            ]
+        },
+        {
+            "country": "Romania",
+            "year": "2018",
+            "format": [
+                "File",
+                "WAV",
+                "EP"
+            ],
+            "label": [
+                "Welter Records"
+            ],
+            "type": "release",
+            "genre": [
+                "Electronic"
+            ],
+            "style": [
+                "Minimal",
+                "Techno"
+            ],
+            "id": 12777221,
+            "barcode": [],
+            "master_id": 0,
+            "master_url": null,
+            "uri": "/release/12777221-Bazait-063",
+            "catno": "WR063",
+            "title": "Bazait - 063",
+            "thumb": "",
+            "cover_image": "",
+            "resource_url": "https://api.discogs.com/releases/12777221",
+            "community": {
+                "want": 2,
+                "have": 3
+            },
+            "format_quantity": 0,
+            "formats": [
+                {
+                    "name": "File",
+                    "qty": "3",
+                    "descriptions": [
+                        "WAV",
+                        "EP"
+                    ]
+                }
+            ]
+        },
+        {
+            "country": "Romania",
+            "year": "2017",
+            "format": [
+                "File",
+                "WAV",
+                "EP"
+            ],
+            "label": [
+                "Welter Records"
+            ],
+            "type": "release",
+            "genre": [
+                "Electronic"
+            ],
+            "style": [
+                "Minimal",
+                "Techno"
+            ],
+            "id": 10325700,
+            "barcode": [],
+            "master_id": 0,
+            "master_url": null,
+            "uri": "/release/10325700-Unknown-Artist-003",
+            "catno": "WR003",
+            "title": "Unknown Artist - 003",
+            "thumb": "",
+            "cover_image": "",
+            "resource_url": "https://api.discogs.com/releases/10325700",
+            "community": {
+                "want": 2,
+                "have": 2
+            },
+            "format_quantity": 0,
+            "formats": [
+                {
+                    "name": "File",
+                    "qty": "4",
+                    "descriptions": [
+                        "WAV",
+                        "EP"
+                    ]
+                }
+            ]
+        },
+        {
+            "country": "Romania",
+            "year": "2018",
+            "format": [
+                "File",
+                "WAV",
+                "EP"
+            ],
+            "label": [
+                "Welter Records"
+            ],
+            "type": "release",
+            "genre": [
+                "Electronic"
+            ],
+            "style": [
+                "Minimal",
+                "Techno"
+            ],
+            "id": 12055476,
+            "barcode": [],
+            "master_id": 0,
+            "master_url": null,
+            "uri": "/release/12055476-Felix-046",
+            "catno": "WR046",
+            "title": "Felix (114) - 046",
+            "thumb": "",
+            "cover_image": "",
+            "resource_url": "https://api.discogs.com/releases/12055476",
+            "community": {
+                "want": 1,
+                "have": 2
+            },
+            "format_quantity": 0,
+            "formats": [
+                {
+                    "name": "File",
+                    "qty": "2",
+                    "descriptions": [
+                        "WAV",
+                        "EP"
+                    ]
+                }
+            ]
+        },
+        {
+            "country": "Romania",
+            "year": "2022",
+            "format": [
+                "File",
+                "FLAC",
+                "Compilation"
+            ],
+            "label": [
+                "Welter Records"
+            ],
+            "type": "release",
+            "genre": [
+                "Electronic"
+            ],
+            "style": [
+                "Minimal Techno"
+            ],
+            "id": 25578112,
+            "barcode": [],
+            "master_id": 0,
+            "master_url": null,
+            "uri": "/release/25578112-Various-Christmas-At-Welter-06",
+            "catno": "CAW06",
+            "title": "Various - Christmas At Welter 06",
+            "thumb": "",
+            "cover_image": "",
+            "resource_url": "https://api.discogs.com/releases/25578112",
+            "community": {
+                "want": 5,
+                "have": 0
+            },
+            "format_quantity": 0,
+            "formats": [
+                {
+                    "name": "File",
+                    "qty": "24",
+                    "descriptions": [
+                        "FLAC",
+                        "Compilation"
+                    ]
+                }
+            ]
+        }
+    ]
+}

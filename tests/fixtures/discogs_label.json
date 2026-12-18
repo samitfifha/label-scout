@@ -1,0 +1,40 @@
+{
+    "id": 1232548,
+    "name": "Welter Records",
+    "resource_url": "https://api.discogs.com/labels/1232548",
+    "uri": "https://www.discogs.com/label/1232548-Welter-Records",
+    "releases_url": "https://api.discogs.com/labels/1232548/releases",
+    "images": [
+        {
+            "type": "primary",
+            "uri": "https://i.discogs.com/8aWFsbrtPpSE7cBTLtEJ025VCYgX2Qzkn7LP_w2qhgk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEyMzI1/NDgtMTUzMDc3ODk4/MS00ODEzLmpwZWc.jpeg",
+            "resource_url": "https://i.discogs.com/8aWFsbrtPpSE7cBTLtEJ025VCYgX2Qzkn7LP_w2qhgk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEyMzI1/NDgtMTUzMDc3ODk4/MS00ODEzLmpwZWc.jpeg",
+            "uri150": "https://i.discogs.com/L_LJa5hCbmT7jID_Yv6iN9_Vs5bt6GGqXGFP-6liAPQ/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEyMzI1/NDgtMTUzMDc3ODk4/MS00ODEzLmpwZWc.jpeg",
+            "width": 600,
+            "height": 600
+        },
+        {
+            "type": "secondary",
+            "uri": "https://i.discogs.com/YbLzWLNjoGrsMRyqpCMo_P3jvGsih_6Zj8YJkAtnqGQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEyMzI1/NDgtMTUwMTQzODI2/Ny05MDQ4LnBuZw.jpeg",
+            "resource_url": "https://i.discogs.com/YbLzWLNjoGrsMRyqpCMo_P3jvGsih_6Zj8YJkAtnqGQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEyMzI1/NDgtMTUwMTQzODI2/Ny05MDQ4LnBuZw.jpeg",
+            "uri150": "https://i.discogs.com/1SAp1wmN5QmVz_h4NhQhJuNbwaq8ZYnCdou20TQAees/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEyMzI1/NDgtMTUwMTQzODI2/Ny05MDQ4LnBuZw.jpeg",
+            "width": 600,
+            "height": 600
+        }
+    ],
+    "contact_info": "welterecords@gmail.com",
+    "profile": "Minimal techno label based in Romania, founded by [a=Verzila].",
+    "data_quality": "Correct",
+    "urls": [
+        "https://www.facebook.com/welterecords/",
+        "https://soundcloud.com/welterecords",
+        "https://welterecords.bandcamp.com/"
+    ],
+    "sublabels": [
+        {
+            "id": 2926376,
+            "name": "Inunct Music",
+            "resource_url": "https://api.discogs.com/labels/2926376"
+        }
+    ]
+}
